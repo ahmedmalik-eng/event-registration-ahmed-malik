@@ -58,6 +58,7 @@ workflows:
         - text: |-
             🚀 Build #$BITRISE_BUILD_NUMBER finished!
             View it: $BITRISE_BUILD_URL
+        - workspace_slack_integration_id: afbed453-d616-4969-9580-b991a0e6a5a1
     triggers:
       push:
       - branch: main
