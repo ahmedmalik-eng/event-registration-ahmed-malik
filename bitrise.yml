@@ -18,7 +18,6 @@ pipelines:
 workflows:
   homework-day-1:
     steps:
-    - activate-ssh-key@4: {}
     - git-clone@8: {}
     - script@1:
         inputs:
